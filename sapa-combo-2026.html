@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combo Du Lịch Sapa Hè 2026 — Sapa Highland Travel</title>
+  <meta name="description"
+    content="Combo Sapa trọn gói chỉ từ 1.190k/người: xe giường nằm khứ hồi, khách sạn & resort cao cấp, hỗ trợ vé Fansipan. Đặt ngay!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Nunito:wght@300;400;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --green-deep: #1a3a2a;
+      --green-mid: #2d5a3d;
+      --green-light: #4a8c5c;
+      --mist: #c8ddd1;
+      --gold: #d4a853;
+      --gold-light: #f0c97a;
+      --cream: #f7f3ee;
+      --white: #ffffff;
+      --text-dark: #1a2a22;
+      --text-mid: #4a6355;
+      --shadow: rgba(26, 58, 42, 0.18);
+      --nav-h: 68px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5vw;
+      background: rgba(26, 58, 42, 0.92);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.25);
+      transition: background 0.3s;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    .nav-logo-img {
+      height: 40px;
+      width: auto;
+      max-width: 56px;
+      object-fit: contain;
+      display: block;
+      /* Nền placeholder — sẽ biến mất khi t chèn logo thật có nền trong suốt */
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px dashed rgba(240, 201, 122, 0.45);
+      border-radius: 8px;
+      padding: 3px;
+    }
+
+    .nav-logo-img.has-logo {
+      background: transparent;
+      border: none;
+      padding: 0;
+    }
+
+    .nav-logo-text span {
+      color: var(--white);
+      font-weight: 400;
+    }
+
+    @media (max-width: 480px) {
+      .nav-logo {
+        font-size: 1.1rem;
+        gap: 8px;
+      }
+
+      .nav-logo-img {
+        height: 34px;
+        max-width: 46px;
+      }
+    }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--green-deep);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      padding: calc(var(--nav-h) + 40px) 5vw 60px;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: url('./di-sa-pa-mua-nao-dep-banner.jpg') center/cover no-repeat;
+    }
+
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, rgba(10, 30, 18, 0.72) 0%, rgba(26, 58, 42, 0.55) 60%, rgba(0, 0, 0, 0.62) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 20px;
+      margin-bottom: 22px;
+      animation: fadeUp 0.8s ease both;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+      animation: fadeUp 0.8s 0.15s ease both;
+    }
+
+    .hero h1 em {
+      color: var(--gold-light);
+      font-style: normal;
+      display: block;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: rgba(255, 255, 255, 0.82);
+      font-weight: 300;
+      margin-bottom: 14px;
+      animation: fadeUp 0.8s 0.25s ease both;
+    }
+
+    .hero-price {
+      font-size: clamp(1.1rem, 3vw, 1.4rem);
+      color: var(--gold-light);
+      font-weight: 700;
+      margin-bottom: 36px;
+      animation: fadeUp 0.8s 0.35s ease both;
+    }
+
+    .hero-price span {
+      font-size: 0.85em;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeUp 0.8s 0.45s ease both;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--green-deep);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: all 0.2s;
+      box-shadow: 0 4px 20px rgba(212, 168, 83, 0.4);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 28px rgba(212, 168, 83, 0.5);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255, 255, 255, 0.5);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 12px 28px;
+      border-radius: 40px;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: all 0.2s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      animation: bounce 2s infinite;
+    }
+
+    .hero-scroll::before {
+      content: '';
+      display: block;
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.5));
+    }
+
+    /* ===== FEATURES ===== */
+    .features {
+      background: var(--white);
+      padding: 80px 5vw;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green-light);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      color: var(--green-deep);
+      line-height: 1.2;
+      margin-bottom: 50px;
+    }
+
+    .section-title strong {
+      color: var(--green-light);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .feature-card {
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 3/4;
+      cursor: default;
+      box-shadow: 0 8px 30px var(--shadow);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px var(--shadow);
+    }
+
+    .feature-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+    }
+
+    .feature-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .feature-card-body {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10, 30, 18, 0.9) 0%, transparent 55%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 22px 20px;
+    }
+
+    .feature-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.5;
+    }
+
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+
+    /* ===== WHY US ===== */
+    .why {
+      background: var(--cream);
+      padding: 80px 5vw;
+    }
+
+    .why-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .why-img {
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px var(--shadow);
+    }
+
+    .why-img img {
+      width: 100%;
+      display: block;
+    }
+
+    .why-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-top: 36px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .why-num {
+      min-width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--green-deep);
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .why-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--green-deep);
+      margin-bottom: 4px;
+    }
+
+    .why-item p {
+      font-size: 0.88rem;
+      color: var(--text-mid);
+      line-height: 1.6;
+    }
+
+    /* ===== COMBOS ===== */
+    .combos {
+      background: var(--green-deep);
+      padding: 80px 5vw;
+    }
+
+    .combos .section-label {
+      color: var(--gold-light);
+    }
+
+    .combos .section-title {
+      color: var(--white);
+    }
+
+    .combo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .combo-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 22px;
+      overflow: hidden;
+      transition: transform 0.3s, border-color 0.3s;
+      backdrop-filter: blur(6px);
+    }
+
+    .combo-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold);
+    }
+
+    .combo-card-img {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+    }
+
+    /* === Combo Gallery === */
+    .combo-gallery {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .combo-gallery-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .combo-gallery-track img {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-prev,
+    .gallery-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.45);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 1.4rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s, background 0.2s;
+      z-index: 3;
+      font-family: serif;
+    }
+
+    .combo-card:hover .gallery-prev,
+    .combo-card:hover .gallery-next {
+      opacity: 1;
+    }
+
+    .gallery-prev {
+      left: 10px;
+    }
+
+    .gallery-next {
+      right: 10px;
+    }
+
+    .gallery-prev:hover,
+    .gallery-next:hover {
+      background: var(--gold);
+      color: var(--green-deep);
+    }
+
+    .gallery-dots {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+      z-index: 3;
+    }
+
+    .gallery-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.5);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: all 0.25s;
+    }
+
+    .gallery-dot:hover {
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .gallery-dot.active {
+      background: var(--gold);
+      width: 22px;
+      border-radius: 4px;
+    }
+
+    /* Khi chỉ có 1 ảnh — ẩn controls */
+    .combo-gallery.single .gallery-prev,
+    .combo-gallery.single .gallery-next,
+    .combo-gallery.single .gallery-dots {
+      display: none;
+    }
+
+    .combo-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 20px;
+    }
+
+    .combo-stars {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      color: var(--gold-light);
+      font-size: 0.85rem;
+    }
+
+    .combo-body {
+      padding: 22px 22px 26px;
+    }
+
+    .combo-body h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .combo-tagline {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 16px;
+    }
+
+    .combo-prices {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .combo-price {
+      background: rgba(212, 168, 83, 0.15);
+      border: 1px solid rgba(212, 168, 83, 0.3);
+      border-radius: 10px;
+      padding: 8px 14px;
+      flex: 1;
+      min-width: 110px;
+      text-align: center;
+    }
+
+    .combo-price .label {
+      font-size: 0.72rem;
+      color: var(--gold-light);
+      letter-spacing: 0.05em;
+      display: block;
+    }
+
+    .combo-price .val {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--gold);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .combo-includes {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .combo-includes li {
+      font-size: 0.83rem;
+      color: rgba(255, 255, 255, 0.78);
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      line-height: 1.5;
+    }
+
+    .combo-includes li::before {
+      content: '✓';
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .combo-cta {
+      display: block;
+      width: 100%;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 13px;
+      border-radius: 12px;
+      text-align: center;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .combo-cta:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    /* ===== PRICING ===== */
+    .pricing {
+      background: var(--white);
+      padding: 80px 5vw;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 24px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .pricing-card {
+      border: 2px solid var(--mist);
+      border-radius: 22px;
+      overflow: hidden;
+      transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+      position: relative;
+    }
+
+    .pricing-card.featured {
+      border-color: var(--gold);
+      transform: scale(1.03);
+      box-shadow: 0 16px 50px rgba(212, 168, 83, 0.2);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--green-light);
+      transform: translateY(-4px) scale(1);
+      box-shadow: 0 12px 40px var(--shadow);
+    }
+
+    .pricing-card.featured:hover {
+      transform: scale(1.03) translateY(-4px);
+    }
+
+    .pricing-ribbon {
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-bottom-left-radius: 12px;
+    }
+
+    .pricing-img {
+      height: 160px;
+      overflow: hidden;
+    }
+
+    .pricing-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pricing-body {
+      padding: 22px 22px 26px;
+    }
+
+    .pricing-body h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--green-deep);
+      margin-bottom: 4px;
+    }
+
+    .pricing-sub {
+      font-size: 0.78rem;
+      color: var(--text-mid);
+      margin-bottom: 18px;
+    }
+
+    .pricing-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .pricing-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .pricing-row .p-label {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+    }
+
+    .pricing-row .p-val {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--green-mid);
+    }
+
+    .pricing-btn {
+      display: block;
+      width: 100%;
+      background: var(--green-deep);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 13px;
+      border-radius: 12px;
+      text-align: center;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: background 0.2s;
+    }
+
+    .pricing-btn:hover {
+      background: var(--green-mid);
+    }
+
+    .pricing-card.featured .pricing-btn {
+      background: var(--gold);
+      color: var(--green-deep);
+    }
+
+    .pricing-card.featured .pricing-btn:hover {
+      background: var(--gold-light);
+    }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonials {
+      background: var(--cream);
+      padding: 80px 5vw;
+    }
+
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .test-card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 20px var(--shadow);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+    }
+
+    .test-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 36px var(--shadow);
+    }
+
+    .test-card::before {
+      content: '"';
+      position: absolute;
+      top: 14px;
+      left: 20px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 5rem;
+      color: var(--mist);
+      line-height: 1;
+    }
+
+    .test-stars {
+      color: var(--gold);
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+
+    .test-text {
+      font-size: 0.9rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .test-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .test-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--green-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .test-author-name {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--green-deep);
+    }
+
+    .test-author-city {
+      font-size: 0.78rem;
+      color: var(--text-mid);
+    }
+
+    /* ===== BOOKING ===== */
+    .booking {
+      position: relative;
+      padding: 100px 5vw;
+      background: var(--green-deep);
+      overflow: hidden;
+    }
+
+    .booking-bg {
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1551632811-561732d1e306?w=1200&q=80') center/cover no-repeat;
+      opacity: 0.12;
+    }
+
+    .booking-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      max-width: 1000px;
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    .booking-left .section-label {
+      color: var(--gold-light);
+    }
+
+    .booking-left .section-title {
+      color: var(--white);
+      margin-bottom: 18px;
+    }
+
+    .booking-left p {
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .booking-hotline {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 16px 20px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .booking-hotline-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .booking-hotline-label {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.55);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .booking-hotline-num {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .booking-form {
+      background: var(--white);
+      border-radius: 22px;
+      padding: 34px 30px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .form-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--green-deep);
+      margin-bottom: 22px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-mid);
+      margin-bottom: 7px;
+      letter-spacing: 0.03em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid var(--mist);
+      border-radius: 10px;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      background: var(--cream);
+      outline: none;
+      transition: border-color 0.2s;
+      appearance: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--green-light);
+      background: #fff;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 14px;
+      background: var(--gold);
+      color: var(--green-deep);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .form-submit:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .form-note {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--text-mid);
+      margin-top: 10px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #0f2018;
+      padding: 40px 5vw;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 0.8rem;
+      line-height: 1.8;
+    }
+
+    footer strong {
+      color: var(--gold-light);
+    }
+
+    /* ===== TOAST ===== */
+    #toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--green-mid);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 14px 28px;
+      border-radius: 40px;
+      z-index: 999;
+      box-shadow: 0 6px 30px rgba(0, 0, 0, 0.25);
+      transition: transform 0.4s ease, opacity 0.4s;
+      opacity: 0;
+    }
+
+    #toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateX(-50%) translateY(0);
+      }
+
+      50% {
+        transform: translateX(-50%) translateY(8px);
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 720px) {
+      .why-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .why-img {
+        display: none;
+      }
+
+      .booking-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .booking-left .section-title {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="top">
+    <a href="#top" class="nav-logo">
+      <!--
+      ⬇⬇⬇ CHÈN LOGO Ở ĐÂY ⬇⬇⬇
+      Cách dùng:
+      - Thay src bên dưới bằng đường dẫn logo của t (vd: "logo.png" hoặc URL).
+      - Khi đã có logo thật, thêm class "has-logo" để bỏ viền dashed placeholder.
+        Ví dụ: <img src="logo.png" class="nav-logo-img has-logo" ...>
+    -->
+      <img src="./logo-dark.png" alt="Vitamin Tour Logo" class="nav-logo-img" />
+      <span class="nav-logo-text">Vitamin<span> Tour</span></span>
+    </a>
+    <a href="#booking" class="nav-cta">Đặt Ngay →</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🏔 Hè 2026 • Combo Trọn Gói</div>
+      <h1>SAPA<em>Thành phố mờ sương</em></h1>
+      <p class="hero-sub">Trải nghiệm mùa hè khác biệt giữa núi rừng Tây Bắc — mát mẻ 18–22°C</p>
+      <p class="hero-price">Chỉ từ <strong>1.190.000đ</strong>/người <span>• Xe giường nằm + Khách sạn + Bữa sáng</span>
+      </p>
+      <div class="hero-btns">
+        <a href="#combos" class="btn-primary">Xem Các Combo</a>
+        <a href="#booking" class="btn-outline">Tư vấn miễn phí</a>
+      </div>
+    </div>
+    <div class="hero-scroll">Cuộn xuống</div>
+  </section>
+
+  <!-- FEATURES / WHY SAPA -->
+  <section class="features" id="features">
+    <div style="max-width:1100px;margin:0 auto;">
+      <p class="section-label reveal">Điểm đến hàng đầu</p>
+      <h2 class="section-title reveal">Vì sao Sapa là lựa chọn<br /><strong>không thể bỏ lỡ mùa Hè?</strong></h2>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <img src="./dinh-fansipan-nam-o-dau.jpg" alt="Fansipan" />
+          <div class="feature-card-body">
+            <div class="feature-icon">🏔</div>
+            <h3>Chinh phục Fansipan</h3>
+            <p>Đỉnh núi cao nhất Đông Dương — 3.143m, cáp treo hiện đại, view mây trời ngoạn mục</p>
+          </div>
+        </div>
+        <div class="feature-card reveal">
+          <img src="./ruong bac thang.webp" alt="Ruộng bậc thang" />
+          <div class="feature-card-body">
+            <div class="feature-icon">🌾</div>
+            <h3>Ruộng bậc thang huyền ảo</h3>
+            <p>Cảnh quan xanh mướt trải dài như tranh vẽ — di sản thiên nhiên đặc trưng Tây Bắc</p>
+          </div>
+        </div>
+        <div class="feature-card reveal">
+          <img src="./mua he.webp?w=600&q=80" alt="Sapa mây" />
+          <div class="feature-card-body">
+            <div class="feature-icon">🌡</div>
+            <h3>Mùa hè rất khác biệt</h3>
+            <p>Khi cả nước oi bức 37°C, Sapa mát mẻ dịu dàng chỉ 18–22°C — thiên đường giải nhiệt</p>
+          </div>
+        </div>
+        <div class="feature-card reveal">
+          <img src="./van hoa.jpg" alt="Văn hóa bản làng" />
+          <div class="feature-card-body">
+            <div class="feature-icon">🏮</div>
+            <h3>Văn hóa vùng cao</h3>
+            <p>Bản Cát Cát, chợ phiên độc đáo, ẩm thực Tây Bắc — trải nghiệm không đâu có</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why" id="why">
+    <div class="why-inner">
+      <div class="why-img reveal">
+        <img src="./anh nhan su.jpg" alt="Sapa Resort" />
+      </div>
+      <div>
+        <p class="section-label reveal">Lợi ích khi đặt combo</p>
+        <h2 class="section-title reveal">Tiết kiệm hơn, trọn vẹn hơn<br /><strong>khi đặt qua chúng tôi</strong></h2>
+        <div class="why-list">
+          <div class="why-item reveal">
+            <div class="why-num">1</div>
+            <div>
+              <h4>Rẻ hơn tự đặt lẻ đến 30%</h4>
+              <p>Combo trọn gói cực kỳ tiết kiệm so với tự book từng dịch vụ riêng lẻ.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <div class="why-num">2</div>
+            <div>
+              <h4>Xe giường nằm khứ hồi Hà Nội – Sapa</h4>
+              <p>Xe tiện nghi, khởi hành mỗi ngày, hỗ trợ đón trả từ nhiều tỉnh thành.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <div class="why-num">3</div>
+            <div>
+              <h4>Khách sạn & Resort ngay trung tâm Sapa</h4>
+              <p>Phòng tiêu chuẩn từ 3★ đến 5★ — bữa sáng buffet, đầy đủ tiện nghi.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <div class="why-num">4</div>
+            <div>
+              <h4>Hỗ trợ vé tham quan & tư vấn lịch trình</h4>
+              <p>Cáp treo Fansipan, Cầu Kính, Cát Cát — đặt vé nhanh, giá ưu đãi, miễn phí tư vấn.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMBOS -->
+  <section class="combos" id="combos">
+    <div style="max-width:1100px;margin:0 auto;">
+      <p class="section-label reveal">Các gói combo</p>
+      <h2 class="section-title reveal">CÁC COMBO CỰC HẤP DẪN 🔥</h2>
+      <div class="combo-grid">
+
+        <!-- Combo 1: A25 -->
+        <div class="combo-card reveal">
+          <div class="combo-card-img">
+            <!-- 🖼 GALLERY — thêm bao nhiêu ảnh tuỳ ý vào trong .combo-gallery-track -->
+            <div class="combo-gallery">
+              <div class="combo-gallery-track">
+                <img src="./A25-0.jpg"
+                  alt="A25 Sapa Hotel - ảnh 1" />
+                <img src="./A25-1.jpg"
+                  alt="A25 Sapa Hotel - ảnh 2" />
+                <img src="./A25-2.jpg"
+                  alt="A25 Sapa Hotel - ảnh 3" />
+                <!-- Thêm ảnh mới: <img src="..." alt="..."/> -->
+              </div>
+              <button class="gallery-prev" aria-label="Ảnh trước">‹</button>
+              <button class="gallery-next" aria-label="Ảnh sau">›</button>
+              <div class="gallery-dots"></div>
+            </div>
+            <div class="combo-badge">Khách sạn 3★</div>
+            <div class="combo-stars">⭐⭐⭐</div>
+          </div>
+          <div class="combo-body">
+            <h3>A25 SAPA – Trung tâm thị trấn</h3>
+            <p class="combo-tagline">Lưu trú tại khách sạn A25 Sapa 3★ ngay trung tâm thị trấn</p>
+            <div class="combo-prices">
+              <div class="combo-price">
+                <span class="label">Combo 2N1Đ</span>
+                <span class="val">1.190k</span>
+              </div>
+              <div class="combo-price">
+                <span class="label">Combo 3N2Đ</span>
+                <span class="val">1.560k</span>
+              </div>
+            </div>
+            <ul class="combo-includes">
+              <li>Xe giường nằm khứ hồi Hà Nội – Sapa</li>
+              <li>1–2 đêm nghỉ phòng tiêu chuẩn tại A25 Sapa</li>
+              <li>Bữa sáng tại khách sạn hằng ngày</li>
+              <li>Miễn phí trà, cà phê, nước lọc trong phòng</li>
+              <li>Hỗ trợ đặt vé cáp treo, cầu kính, tư vấn lịch trình miễn phí</li>
+              <li>Hỗ trợ đón từ Bắc Giang, Bắc Ninh, Thái Nguyên, Hải Phòng, Quảng Ninh (phụ thu)</li>
+            </ul>
+            <a href="#booking" class="combo-cta">Đặt Combo Này →</a>
+          </div>
+        </div>
+
+        <!-- Combo 2: Highland -->
+        <div class="combo-card reveal">
+          <div class="combo-card-img">
+            <!-- 🖼 GALLERY — thêm bao nhiêu ảnh tuỳ ý vào trong .combo-gallery-track -->
+            <div class="combo-gallery">
+              <div class="combo-gallery-track">
+                <img src="./highland-0.webp"
+                  alt="Sapa Highland Resort - ảnh 1" />
+                <img src="./highland-1.jpg"
+                  alt="Sapa Highland Resort - ảnh 2" />
+                <img src="./highland-2.jpg"
+                  alt="Sapa Highland Resort - ảnh 3" />
+                <!-- Thêm ảnh mới: <img src="..." alt="..."/> -->
+              </div>
+              <button class="gallery-prev" aria-label="Ảnh trước">‹</button>
+              <button class="gallery-next" aria-label="Ảnh sau">›</button>
+              <div class="gallery-dots"></div>
+            </div>
+            <div class="combo-badge">Resort 4★ ⭐ Bán chạy</div>
+            <div class="combo-stars">⭐⭐⭐⭐</div>
+          </div>
+          <div class="combo-body">
+            <h3>SAPA HIGHLAND RESORT & SPA</h3>
+            <p class="combo-tagline">Khu nghỉ dưỡng sang chảnh — hồ bơi 4 mùa, spa thư giãn tuyệt vời</p>
+            <div class="combo-prices">
+              <div class="combo-price">
+                <span class="label">Combo 2N1Đ</span>
+                <span class="val">1.390k</span>
+              </div>
+              <div class="combo-price">
+                <span class="label">Combo 3N2Đ</span>
+                <span class="val">1.890k</span>
+              </div>
+            </div>
+            <ul class="combo-includes">
+              <li>Xe giường nằm khứ hồi Hà Nội – Sapa</li>
+              <li>1–2 đêm phòng Deluxe tiêu chuẩn 2 người lớn</li>
+              <li>Bữa sáng buffet thượng hạng tại khách sạn</li>
+              <li>Miễn phí hồ bơi 4 mùa & phòng tập Gym</li>
+              <li>Miễn phí trà, cà phê, nước lọc trong phòng</li>
+              <li>Tháng 6–8: +100k/người • Lễ tết/cuối tuần phụ thu</li>
+            </ul>
+            <a href="#booking" class="combo-cta">Đặt Combo Này →</a>
+          </div>
+        </div>
+
+        <!-- Combo 3: SilkPath -->
+        <div class="combo-card reveal">
+          <div class="combo-card-img">
+            <!-- 🖼 GALLERY — thêm bao nhiêu ảnh tuỳ ý vào trong .combo-gallery-track -->
+            <div class="combo-gallery">
+              <div class="combo-gallery-track">
+                <img src="./silkpath-0webp.webp"
+                  alt="SilkPath Grand Resort - ảnh 1" />
+                <img src="./silkpath-1.jpg"
+                  alt="SilkPath Grand Resort - ảnh 2" />
+                <img src="./silkpath-2.jpg"
+                  alt="SilkPath Grand Resort - ảnh 3" />
+                <!-- Thêm ảnh mới: <img src="..." alt="..."/> -->
+              </div>
+              <button class="gallery-prev" aria-label="Ảnh trước">‹</button>
+              <button class="gallery-next" aria-label="Ảnh sau">›</button>
+              <div class="gallery-dots"></div>
+            </div>
+            <div class="combo-badge">Resort 5★ Sang trọng</div>
+            <div class="combo-stars">⭐⭐⭐⭐⭐</div>
+          </div>
+          <div class="combo-body">
+            <h3>SILKPATH GRAND RESORT & SPA</h3>
+            <p class="combo-tagline">Tiêu chuẩn quốc tế 5★ — thiết kế Pháp, ôm theo sườn ruộng bậc thang huyền ảo</p>
+            <div class="combo-prices">
+              <div class="combo-price">
+                <span class="label">Combo 2N1Đ</span>
+                <span class="val">2.090k</span>
+              </div>
+              <div class="combo-price">
+                <span class="label">Combo 3N2Đ</span>
+                <span class="val">3.190k</span>
+              </div>
+            </div>
+            <ul class="combo-includes">
+              <li>Xe giường nằm khứ hồi Hà Nội – Sapa</li>
+              <li>1–2 đêm phòng Classic Garden View tại SilkPath Sapa</li>
+              <li>Bữa sáng buffet cao cấp tại resort</li>
+              <li>Đồ uống chào mừng khi nhận phòng</li>
+              <li>Miễn phí Gym, bể bơi, internet toàn resort</li>
+              <li>Tháng 6–8: +150k/người • Áp dụng từ 2 người</li>
+            </ul>
+            <a href="#booking" class="combo-cta">Đặt Combo Này →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING COMPARISON -->
+  <section class="pricing" id="pricing">
+    <div style="max-width:960px;margin:0 auto;">
+      <p class="section-label reveal">So sánh gói combo</p>
+      <h2 class="section-title reveal">Chọn combo phù hợp<br /><strong>với bạn</strong></h2>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal">
+          <div class="pricing-img">
+            <img src="./A25-0.jpg" alt="A25" />
+          </div>
+          <div class="pricing-body">
+            <h3>A25 SAPA</h3>
+            <p class="pricing-sub">Khách sạn 3★ trung tâm thị trấn</p>
+            <div class="pricing-rows">
+              <div class="pricing-row">
+                <span class="p-label">Combo 2N1Đ</span>
+                <span class="p-val">1.190.000đ</span>
+              </div>
+              <div class="pricing-row">
+                <span class="p-label">Combo 3N2Đ</span>
+                <span class="p-val">1.560.000đ</span>
+              </div>
+            </div>
+            <a href="#booking" class="pricing-btn">Đặt combo này</a>
+          </div>
+        </div>
+        <div class="pricing-card featured reveal">
+          <div class="pricing-ribbon">🔥 Bán chạy</div>
+          <div class="pricing-img">
+            <img src="./highland-0.webp" alt="Highland" />
+          </div>
+          <div class="pricing-body">
+            <h3>SAPA HIGHLAND RESORT</h3>
+            <p class="pricing-sub">Resort 4★ — hồ bơi, spa view núi đẹp</p>
+            <div class="pricing-rows">
+              <div class="pricing-row">
+                <span class="p-label">Combo 2N1Đ</span>
+                <span class="p-val">1.390.000đ</span>
+              </div>
+              <div class="pricing-row">
+                <span class="p-label">Combo 3N2Đ</span>
+                <span class="p-val">1.890.000đ</span>
+              </div>
+            </div>
+            <a href="#booking" class="pricing-btn">Đặt combo này</a>
+          </div>
+        </div>
+        <div class="pricing-card reveal">
+          <div class="pricing-img">
+            <img src="./silkpath-0webp.webp" alt="SilkPath" />
+          </div>
+          <div class="pricing-body">
+            <h3>SILKPATH GRAND RESORT</h3>
+            <p class="pricing-sub">Resort 5★ quốc tế đỉnh đồi sang trọng</p>
+            <div class="pricing-rows">
+              <div class="pricing-row">
+                <span class="p-label">Combo 2N1Đ</span>
+                <span class="p-val">2.090.000đ</span>
+              </div>
+              <div class="pricing-row">
+                <span class="p-label">Combo 3N2Đ</span>
+                <span class="p-val">3.190.000đ</span>
+              </div>
+            </div>
+            <a href="#booking" class="pricing-btn">Đặt combo này</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div style="max-width:1000px;margin:0 auto;">
+      <p class="section-label reveal">Khách hàng nói gì?</p>
+      <h2 class="section-title reveal">Hàng nghìn du khách đã<br /><strong>yêu Sapa cùng chúng tôi</strong></h2>
+      <div class="test-grid">
+        <div class="test-card reveal">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">Combo cực kỳ đáng tiền! Xe giường nằm thoải mái, khách sạn ngay trung tâm, view cực đẹp.
+            Sẽ quay lại với tour Sapa lần nữa!</p>
+          <div class="test-author">
+            <div class="test-avatar">MA</div>
+            <div>
+              <div class="test-author-name">Minh Anh</div>
+              <div class="test-author-city">📍 Hà Nội</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">Đi Highland Resort 3N2Đ, dịch vụ chu đáo từ A đến Z. Hỗ trợ đặt vé Fansipan rất nhanh,
+            hướng dẫn lịch trình chi tiết. 10 điểm!</p>
+          <div class="test-author">
+            <div class="test-avatar">QH</div>
+            <div>
+              <div class="test-author-name">Quang Huy</div>
+              <div class="test-author-city">📍 TP. Hồ Chí Minh</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">SilkPath xịn sò ngoài mong đợi. Giá tốt hơn tự đặt lẻ rất nhiều. Cả gia đình rất hài
+            lòng, sẽ giới thiệu cho bạn bè!</p>
+          <div class="test-author">
+            <div class="test-avatar">TH</div>
+            <div>
+              <div class="test-author-name">Thu Hà</div>
+              <div class="test-author-city">📍 Đà Nẵng</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking" id="booking">
+    <div class="booking-bg"></div>
+    <div class="booking-inner">
+      <div class="booking-left">
+        <p class="section-label">Đặt tour ngay hôm nay</p>
+        <h2 class="section-title">ĐẶT NGAY<br />COMBO SAPA HÈ 2026</h2>
+        <p>Để lại thông tin, chúng tôi sẽ gọi lại tư vấn miễn phí trong vòng 5 phút. Hỗ trợ 24/7, đặt linh hoạt, hoàn
+          hủy dễ dàng.</p>
+        <div class="booking-hotline">
+          <div class="booking-hotline-icon">📞</div>
+          <div>
+            <div class="booking-hotline-label">Hotline / Zalo</div>
+            <div class="booking-hotline-num">0393 770 835</div>
+          </div>
+        </div>
+      </div>
+      <div class="booking-form reveal">
+        <div class="form-title">📋 Đăng ký tư vấn miễn phí</div>
+        <div class="form-group">
+          <label>Họ và tên *</label>
+          <input type="text" placeholder="Nguyễn Văn A" id="f-name" />
+        </div>
+        <div class="form-group">
+          <label>Số điện thoại *</label>
+          <input type="tel" placeholder="0912 345 678" id="f-phone" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="email@example.com" id="f-email" />
+        </div>
+        <div class="form-group">
+          <label>Combo quan tâm</label>
+          <select id="f-combo">
+            <option value="">— Chọn combo phù hợp —</option>
+            <option>A25 Sapa 2N1Đ – 1.190.000đ/người</option>
+            <option>A25 Sapa 3N2Đ – 1.560.000đ/người</option>
+            <option>Highland Resort 2N1Đ – 1.390.000đ/người</option>
+            <option>Highland Resort 3N2Đ – 1.890.000đ/người</option>
+            <option>SilkPath Grand 2N1Đ – 2.090.000đ/người</option>
+            <option>SilkPath Grand 3N2Đ – 3.190.000đ/người</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Ghi chú / Yêu cầu thêm</label>
+          <textarea placeholder="Số lượng người, ngày đi dự kiến, tỉnh khởi hành..." id="f-note"></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm()">🚀 Đặt Ngay & Nhận Tư Vấn Miễn Phí</button>
+        <p class="form-note">🔒 Thông tin của bạn được bảo mật tuyệt đối</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Sapa Highland Travel</strong> — Combo Du lịch Sapa Hè 2026</p>
+    <p>Tel/Zalo: <strong>0393 770 835</strong> • Hỗ trợ 24/7</p>
+    <p style="margin-top:12px;font-size:0.72rem;">© 2026 Sapa Highland Travel. Tất cả quyền được bảo lưu.</p>
+  </footer>
+
+  <!-- TOAST -->
+  <div id="toast">✅ Đã ghi nhận! Chúng tôi sẽ liên hệ bạn sớm nhất!</div>
+
+  <script>
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 80);
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(r => obs.observe(r));
+
+    // Smooth active nav
+    window.addEventListener('scroll', () => {
+      const nav = document.querySelector('nav');
+      nav.style.background = window.scrollY > 60
+        ? 'rgba(15,32,24,0.97)' : 'rgba(26,58,42,0.92)';
+    });
+
+    // ===== COMBO GALLERY =====
+    document.querySelectorAll('.combo-gallery').forEach(gallery => {
+      const track = gallery.querySelector('.combo-gallery-track');
+      const slides = track.querySelectorAll('img');
+      const total = slides.length;
+      const dotsBox = gallery.querySelector('.gallery-dots');
+
+      if (total <= 1) {
+        gallery.classList.add('single');
+        return;
+      }
+
+      // Tạo dots
+      for (let i = 0; i < total; i++) {
+        const dot = document.createElement('button');
+        dot.className = 'gallery-dot' + (i === 0 ? ' active' : '');
+        dot.dataset.index = i;
+        dot.setAttribute('aria-label', 'Ảnh ' + (i + 1));
+        dotsBox.appendChild(dot);
+      }
+
+      let current = 0;
+      let timer = null;
+
+      function goTo(i) {
+        current = (i + total) % total;
+        track.style.transform = 'translateX(-' + (current * 100) + '%)';
+        gallery.querySelectorAll('.gallery-dot').forEach((d, k) => {
+          d.classList.toggle('active', k === current);
+        });
+      }
+      function play() {
+        stop();
+        timer = setInterval(() => goTo(current + 1), 4500);
+      }
+      function stop() {
+        if (timer) { clearInterval(timer); timer = null; }
+      }
+
+      gallery.querySelector('.gallery-prev').addEventListener('click', e => {
+        e.preventDefault(); goTo(current - 1); play();
+      });
+      gallery.querySelector('.gallery-next').addEventListener('click', e => {
+        e.preventDefault(); goTo(current + 1); play();
+      });
+      dotsBox.addEventListener('click', e => {
+        if (e.target.classList.contains('gallery-dot')) {
+          goTo(parseInt(e.target.dataset.index, 10));
+          play();
+        }
+      });
+
+      // Pause khi hover
+      gallery.addEventListener('mouseenter', stop);
+      gallery.addEventListener('mouseleave', play);
+
+      // Swipe trên mobile
+      let startX = 0, deltaX = 0;
+      gallery.addEventListener('touchstart', e => {
+        startX = e.touches[0].clientX; deltaX = 0; stop();
+      }, { passive: true });
+      gallery.addEventListener('touchmove', e => {
+        deltaX = e.touches[0].clientX - startX;
+      }, { passive: true });
+      gallery.addEventListener('touchend', () => {
+        if (Math.abs(deltaX) > 40) goTo(current + (deltaX < 0 ? 1 : -1));
+        play();
+      });
+
+      play();
+    });
+
+    // Form submit
+    function submitForm() {
+      const name = document.getElementById('f-name').value.trim();
+      const phone = document.getElementById('f-phone').value.trim();
+      if (!name || !phone) {
+        alert('Vui lòng điền Họ tên và Số điện thoại!');
+        return;
+      }
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3500);
+      document.getElementById('f-name').value = '';
+      document.getElementById('f-phone').value = '';
+      document.getElementById('f-email').value = '';
+      document.getElementById('f-combo').value = '';
+      document.getElementById('f-note').value = '';
+    }
+  </script>
+</body>
+
+</html>
